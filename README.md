@@ -16,9 +16,18 @@
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tejashwini-yadav-902003288/)
+## 🌐 Connect With Me
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tejashwiniyadav2005@gmail.com)
+<p align="left">
+  <a href="https://www.linkedin.com/in/tejashwini-yadav-902003288/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:tejashwiniyadav2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+**LinkedIn Profile:** [linkedin.com/in/tejashwini-yadav-902003288](https://www.linkedin.com/in/tejashwini-yadav-902003288/)
 
 
 ## 🏆 GitHub Trophies
