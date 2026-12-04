@@ -2,7 +2,7 @@
 
 **Aspiring Software Engineer || AI/ML Enthusiast || Data Analytics || Full Stack Developer from India 🇮🇳**
 
-📧 Email Me 👉 **[tejashwiniyadav2005@gmail.com](mailto:tejashwiniyadav06@gmail.com)** for collaboration, projects, or opportunities 😊
+📧 Email Me 👉 **[tejashwiniyadav06@gmail.com](mailto:tejashwiniyadav06@gmail.com)** for collaboration, projects, or opportunities 😊
 
 * 🔭 **I'm currently working on:** Personalized Learning Path Optimization Using AI-Based Cognitive State Modeling — an intelligent framework combining deep learning and behavioral analytics for adaptive education
 * 🌱 **I'm currently learning:** Advanced Machine Learning, Data Structures & Algorithms, and Full Stack Development concepts
