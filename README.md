@@ -9,7 +9,7 @@
 * 👯 **I'm looking to collaborate on:** AI/ML projects, Data Analytics solutions, and real-world problem-solving applications
 * 🤔 **I'm looking for help with:** Advanced competitive programming and deploying machine learning models in production environments
 * 💬 **Ask me about:** Python, AI/ML projects, Google Earth Engine, RAG systems, and my AI internship experience at Acmegrade
-* 📫 **How to reach me:** [tejashwiniyadav2005@gmail.com](mailto:tejashwiniyadav2005@gmail.com)
+* 📫 **How to reach me:** [tejashwiniyadav06@gmail.com](mailto:tejashwiniyadav06@gmail.com)
 * 😄 **Pronouns:** She/Her
 * ⚡ **Fun fact:** I love turning complex data into clear insights — from tracking mental health patterns to optimizing personalized learning paths using AI 🧠
 * 
